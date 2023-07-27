@@ -5,8 +5,8 @@
 
 # Commands
 ## Blacklist
-- Useage: {prefix}bl add/del {word}
-- Example: `=bl add hi`
+- Useage: {prefix}bl ban/unban {word}
+- Example: `=bl ban hi`
 
 ## Say
 - Useage: {prefix}say {content}
